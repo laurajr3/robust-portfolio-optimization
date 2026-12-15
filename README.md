@@ -97,7 +97,7 @@ The first set of experiments considers uncertainty in expected returns ($\mu$) o
 - **Classical benchmarks:** Equal-weighted ($1/n$), minimum-variance (MinV), and mean-variance (MV) portfolios.
 - **Robust strategies:** Box uncertainty (RO Box), ellipsoidal uncertainty (RO Ellips), and the zero-net alpha-adjustment approach (RO NetAlpha).
 
-Both long-only and short-selling settings are considered, with different levels of risk aversion. The analysis focuses primarily on $\lambda=0.25$, while the outcomes for alternative risk aversion levels are reported in the appendix of the research paper, available at [here](docs/research_paper.pdf).
+Both long-only and short-selling settings are considered, with different levels of risk aversion. The analysis focuses primarily on $\lambda=0.25$, while the outcomes for alternative risk aversion levels are reported in the appendix of the research paper, available [here](docs/research_paper.pdf).
 
 To reflect portfolio selection by investors with different asset preferences, 10 assets are randomly selected from the 27 available stocks in each simulation. This also reflects the practical considerations involved in managing a portfolio with a smaller number of assets. Each experiment is repeated 500 times, with portfolios rebalanced weekly. 
 
@@ -118,7 +118,7 @@ The strategies are compared using four performance measures:
 - **Portfolio volatility:** Standard deviation of out-of-sample net returns.
 - **Portfolio turnover:** Average absolute change in portfolio weights across rebalancing periods, accounting for asset returns.
 
-For each strategy, the performance measures are averaged across the simulation iterations. The results are used to assess portfolio performance, diversification, and stability, with particular emphasis on whether incorporating covariance uncertainty provides sufficient benefits to justify the additional modelling and computational complexity. Detailed results and individual model plots are provided in the appendix of the research paper, available at [here](docs/research_paper.pdf).
+For each strategy, the performance measures are averaged across the simulation iterations. The results are used to assess portfolio performance, diversification, and stability, with particular emphasis on whether incorporating covariance uncertainty provides sufficient benefits to justify the additional modelling and computational complexity. Detailed results and individual model plots are provided in the appendix of the research paper, available [here](docs/research_paper.pdf).
 
 ## 5. Results and Discussion
 
