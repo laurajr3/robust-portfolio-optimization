@@ -6,7 +6,7 @@ This project investigates robust portfolio optimization within the classical mea
 
 Two sources of uncertainty are considered: (i) uncertainty in expected returns ($\mu$) and (ii) simultaneous uncertainty in expected returns ($\mu$) and the covariance matrix ($\Sigma$). Different uncertainty sets are explored to formulate robust optimization models.
 
-The proposed strategies are compared against classical benchmarks, including the Dow Jones Industrial Average (DJIA), equal-weighted, minimum-variance, and mean-variance portfolios. The analysis considers both long-only and short-selling settings, as well as different levels of risk aversion.
+The proposed strategies are compared against classical benchmarks, including the Dow Jones Industrial Average (DJIA), equal-weighted, minimum-variance, and mean-variance portfolios. The analysis considers both long-only and short-selling settings, as well as different levels of risk aversion ($\lambda$).
 
 The resulting optimization problems are reformulated using conic optimization techniques, namely Second-Order Cone Programming (SOCP) and Semidefinite Programming (SDP), and implemented in Python.
 
